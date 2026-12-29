@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRIPLOG — Shanghai</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="#" data-section="home">
+      <span class="brand-mark">T</span>
+      <span>TRIPLOG<small>YOUR TRAVEL JOURNAL</small></span>
+    </a>
+
+    <div class="side-label">WORKSPACE</div>
+    <nav class="main-nav">
+      <button class="nav-link active" data-section="overview">⌂ Overview</button>
+      <button class="nav-link" data-section="schedule">▦ Travel schedule</button>
+      <button class="nav-link" data-section="places">⌖ Saved places</button>
+      <button class="nav-link" data-section="packing">☑ Packing list</button>
+    </nav>
+
+    <div class="side-label">YOUR TRIP · 2027</div>
+    <nav class="day-nav">
+      <button class="day-link" data-day="01.12">12 · Day 01</button>
+      <button class="day-link" data-day="01.13">13 · Day 02</button>
+      <button class="day-link" data-day="01.14">14 · Day 03</button>
+      <button class="day-link" data-day="01.15">15 · Day 04</button>
+    </nav>
+    <div class="sidebar-bottom">SHANGHAI, CHINA<br>JAN 12 — 15, 2027</div>
+  </aside>
+
+  <main class="main-content">
+    <header class="topbar">
+      <div class="mobile-brand">TRIPLOG / SHANGHAI</div>
+      <span class="trip-status">UPCOMING TRIP</span>
+    </header>
+
+    <section id="overview" class="page-section active">
+      <div class="eyebrow">YOUR NEXT ADVENTURE · 2027</div>
+      <div class="hero">
+        <div>
+          <p class="hero-kicker">你好, SHANGHAI</p>
+          <h1>A little trip,<br><em>a lot of memories.</em></h1>
+          <p class="hero-desc">3 nights and 4 days in the city of contrasts.</p>
+          <button class="primary-btn" data-section="schedule">Explore itinerary ↗</button>
+        </div>
+        <div class="hero-stamp"><span>上海</span><strong>SH</strong><small>31°13'N<br>121°28'E</small></div>
+      </div>
+
+      <div class="overview-grid">
+        <article class="info-card">
+          <div class="eyebrow">TRAVEL DATES</div>
+          <h2>JAN 12 — 15</h2>
+          <p>Tuesday to Friday · 2027</p>
+          <div class="date-chips"><span>DAY 01</span><span>DAY 02</span><span>DAY 03</span><span>DAY 04</span></div>
+        </article>
+        <article class="info-card">
+          <div class="eyebrow">TRAVELERS</div>
+          <h2>02 PEOPLE</h2>
+          <p>A trip to remember together.</p>
+        </article>
+        <article class="info-card">
+          <div class="eyebrow">YOUR HOTEL</div>
+          <h2>The Eton Hotel</h2>
+          <p>Shanghai · Pudong</p>
+          <a href="https://www.google.com/maps/search/?api=1&query=The+Eton+Hotel+Shanghai" target="_blank">View on map ↗</a>
+        </article>
+      </div>
+
+      <div class="section-heading"><h2>Flight details</h2></div>
+      <div class="flight-grid">
+        <article class="flight-card">
+          <div class="eyebrow">OUTBOUND · JAN 12</div>
+          <div class="flight-route">
+            <div><strong>08:55</strong><small>ICN · SEOUL</small></div>
+            <span>✈ ─────</span>
+            <div><strong>10:00</strong><small>PVG · SHANGHAI</small></div>
+          </div>
+          <p>MU5052 · China Eastern</p>
+        </article>
+        <article class="flight-card">
+          <div class="eyebrow">RETURN · JAN 15</div>
+          <div class="flight-route">
+            <div><strong>14:05</strong><small>PVG · SHANGHAI</small></div>
+            <span>✈ ─────</span>
+            <div><strong>17:25</strong><small>ICN · SEOUL</small></div>
+          </div>
+          <p>MU8603 / FM827 · China Eastern</p>
+        </article>
+      </div>
+
+      <div class="section-heading"><h2>Four days in Shanghai</h2></div>
+      <div class="day-preview-grid">
+        <button class="preview-card" data-day="01.12"><span>DAY 01 · JAN 12</span><strong>Arrival &<br>night view</strong><small>豫园 · 外滩</small></button>
+        <button class="preview-card" data-day="01.13"><span>DAY 02 · JAN 13</span><strong>Explore<br>the city</strong><small>武康路 · 田子坊</small></button>
+        <button class="preview-card" data-day="01.14"><span>DAY 03 · JAN 14</span><strong>Disney<br>day!</strong><small>Shanghai Disneyland</small></button>
+        <button class="preview-card" data-day="01.15"><span>DAY 04 · JAN 15</span><strong>See you<br>again, SH.</strong><small>Back to Seoul</small></button>
+      </div>
+    </section>
+
+    <section id="schedule" class="page-section">
+      <div class="page-heading">
+        <div class="eyebrow">PLAN YOUR DAYS</div>
+        <h1>Travel schedule</h1>
+        <p>날짜별 일정을 추가하고 수정하거나 삭제할 수 있어요.</p>
+      </div>
+
+      <div class="date-tabs">
+        <button class="date-tab active" data-day="01.12"><b>12</b><span>DAY 01</span></button>
+        <button class="date-tab" data-day="01.13"><b>13</b><span>DAY 02</span></button>
+        <button class="date-tab" data-day="01.14"><b>14</b><span>DAY 03</span></button>
+        <button class="date-tab" data-day="01.15"><b>15</b><span>DAY 04</span></button>
+      </div>
+
+      <div class="schedule-layout">
+        <div class="schedule-main" id="day-content"></div>
+
+        <aside class="schedule-editor" id="schedule-editor">
+          <div class="editor-heading">
+            <div class="eyebrow">MAKE IT YOURS</div>
+            <h3 id="schedule-form-title">일정 추가하기</h3>
+          </div>
+          <form id="schedule-form">
+            <input type="hidden" id="schedule-edit-id">
+            <label for="schedule-date">날짜</label>
+            <select id="schedule-date">
+              <option value="01.12">1월 12일 · Day 01</option>
+              <option value="01.13">1월 13일 · Day 02</option>
+              <option value="01.14">1월 14일 · Day 03</option>
+              <option value="01.15">1월 15일 · Day 04</option>
+            </select>
+            <label for="schedule-time">시간</label>
+            <input id="schedule-time" type="time" required>
+            <label for="schedule-place">장소 / 일정</label>
+            <input id="schedule-place" type="text" placeholder="예: 예원 · 豫园" required>
+            <label for="schedule-note">메모</label>
+            <textarea id="schedule-note" rows="3" placeholder="간단한 메모"></textarea>
+            <button class="primary-btn form-submit" type="submit" id="schedule-submit">일정 추가 ＋</button>
+            <button class="cancel-btn hidden" type="button" id="cancel-edit">수정 취소</button>
+          </form>
+          <p class="editor-hint">일정은 브라우저에 자동 저장됩니다.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="places" class="page-section">
+      <div class="page-heading">
+        <div class="eyebrow">COLLECT YOUR SPOTS</div>
+        <h1>Saved places</h1>
+        <p>날짜와 종류별로 상하이의 장소를 정리해 두세요.</p>
+      </div>
+      <div class="filter-row">
+        <select id="place-date-filter">
+          <option value="all">모든 날짜</option>
+          <option value="01.12">1월 12일</option>
+          <option value="01.13">1월 13일</option>
+          <option value="01.14">1월 14일</option>
+          <option value="01.15">1월 15일</option>
+        </select>
+        <select id="place-category-filter">
+          <option value="all">모든 종류</option>
+          <option>식당</option><option>쇼핑</option>
+          <option>카페·디저트</option><option>관광지</option><option>숙소·교통</option>
+        </select>
+      </div>
+      <div id="place-list" class="place-grid"></div>
+
+      <div class="add-place-panel">
+        <div>
+          <div class="eyebrow">YOUR DISCOVERY</div>
+          <h2>새로운 장소 저장하기</h2>
+          <p>중국어 주소를 입력하면 지도에서 찾기 쉬워요.</p>
+        </div>
+        <form id="place-form" class="place-form">
+          <input id="new-place-name" placeholder="장소 이름" required>
+          <input id="new-place-address" placeholder="중국어 주소" required>
+          <select id="new-place-date">
+            <option value="01.12">1월 12일</option><option value="01.13">1월 13일</option>
+            <option value="01.14">1월 14일</option><option value="01.15">1월 15일</option>
+          </select>
+          <select id="new-place-category">
+            <option>식당</option><option>쇼핑</option><option>카페·디저트</option><option>관광지</option><option>숙소·교통</option>
+          </select>
+          <button class="primary-btn" type="submit">장소 저장 ＋</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="packing" class="page-section">
+      <div class="page-heading">
+        <div class="eyebrow">DON'T FORGET A THING</div>
+        <h1>Packing list</h1>
+        <p>체크한 항목은 자동으로 저장됩니다.</p>
+      </div>
+      <div class="packing-progress">
+        <div><strong id="packing-count">0 / 0</strong><span>ITEMS PACKED</span></div>
+        <div class="progress-track"><i id="packing-progress-bar"></i></div>
+      </div>
+      <div id="packing-list" class="packing-grid"></div>
+    </section>
+
+    <footer>MADE FOR YOUR SHANGHAI JOURNEY ✳ JANUARY 2027</footer>
+  </main>
+</div>
+</body>
+</html>
